@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 196" width="840" height="196" role="img" aria-labelledby="t">
+<title id="t">MERITUM: employee appraisals for the Polish civil service. Names, emails and phone numbers are masked before text reaches the AI.</title>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+@keyframes d{to{stroke-dashoffset:-8}}.d{animation:d 1s linear infinite}
+@keyframes e0{0.00%{opacity:0}2.08%{opacity:1}30.83%{opacity:1}32.92%{opacity:0}100%{opacity:0}}.e0{opacity:1;animation:e0 12s linear infinite}
+@keyframes k0{0%{transform:scaleX(0)}8.33%{transform:scaleX(0)}13.33%{transform:scaleX(1)}100%{transform:scaleX(1)}}.k0{transform-origin:617.7px 0;animation:k0 12s ease-in-out infinite}
+@keyframes o0{0%{opacity:0}15.00%{opacity:0}17.50%{opacity:1}100%{opacity:1}}.o0{animation:o0 12s linear infinite}
+@keyframes e1{0%{opacity:0}33.33%{opacity:0}35.42%{opacity:1}64.17%{opacity:1}66.25%{opacity:0}100%{opacity:0}}.e1{opacity:0;animation:e1 12s linear infinite}
+@keyframes k1{0%{transform:scaleX(0)}41.67%{transform:scaleX(0)}46.67%{transform:scaleX(1)}100%{transform:scaleX(1)}}.k1{transform-origin:598.3px 0;animation:k1 12s ease-in-out infinite}
+@keyframes o1{0%{opacity:0}48.33%{opacity:0}50.83%{opacity:1}100%{opacity:1}}.o1{animation:o1 12s linear infinite}
+@keyframes e2{0%{opacity:0}66.67%{opacity:0}68.75%{opacity:1}97.50%{opacity:1}99.58%{opacity:0}100%{opacity:0}}.e2{opacity:0;animation:e2 12s linear infinite}
+@keyframes k2{0%{transform:scaleX(0)}75.00%{transform:scaleX(0)}80.00%{transform:scaleX(1)}100%{transform:scaleX(1)}}.k2{transform-origin:559.5px 0;animation:k2 12s ease-in-out infinite}
+@keyframes o2{0%{opacity:0}81.67%{opacity:0}84.17%{opacity:1}100%{opacity:1}}.o2{animation:o2 12s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="839" height="195" rx="12" fill="#0D1117" stroke="#30363D"/>
+<text x="28" y="56" fill="#E6EDF3" font-size="32" class="s" xml:space="preserve" font-weight="800">MERITUM</text>
+<text x="28" y="92" fill="#E6EDF3" font-size="18" class="s" xml:space="preserve" >Employee appraisals for the Polish</text>
+<text x="28" y="117" fill="#E6EDF3" font-size="18" class="s" xml:space="preserve" >civil service, with AI kept in check</text>
+<text x="28" y="168" fill="#38BDF8" font-size="15" class="m" xml:space="preserve" >Java · Spring Boot · Next.js · FastAPI</text>
+<text x="500" y="46" fill="#8B949E" font-size="14" class="s" xml:space="preserve" >Text in</text><text x="500" y="122" fill="#8B949E" font-size="14" class="s" xml:space="preserve" >What the AI sees</text>
+<rect x="500" y="56" width="312" height="40" rx="7" fill="#161B22"/><rect x="500" y="132" width="312" height="40" rx="7" fill="#161B22"/>
+<path class="d" d="M656 102V126" stroke="#34D399" stroke-width="2" stroke-dasharray="4 4"/>
+<g class="e0"><text x="514" y="82" fill="#E6EDF3" font-size="16" class="m" xml:space="preserve" textLength="97.0">Review for</text><text x="620.7" y="82" fill="#FBBF24" font-size="16" class="m" xml:space="preserve" textLength="116.4">Anna Example</text><rect class="k0" x="617.7" y="65" width="122.4" height="22" rx="4" fill="#34D399"/><g class="o0"><text x="514" y="158" fill="#E6EDF3" font-size="16" class="m" xml:space="preserve" textLength="97.0">Review for</text><text x="620.7" y="158" fill="#34D399" font-size="16" class="m" xml:space="preserve" textLength="77.6">[PERSON]</text></g></g>
+<g class="e1"><text x="514" y="82" fill="#E6EDF3" font-size="16" class="m" xml:space="preserve" textLength="77.6">Write to</text><text x="601.3" y="82" fill="#FBBF24" font-size="16" class="m" xml:space="preserve" textLength="155.2">anna@example.com</text><rect class="k1" x="598.3" y="65" width="161.2" height="22" rx="4" fill="#34D399"/><g class="o1"><text x="514" y="158" fill="#E6EDF3" font-size="16" class="m" xml:space="preserve" textLength="77.6">Write to</text><text x="601.3" y="158" fill="#34D399" font-size="16" class="m" xml:space="preserve" textLength="67.9">[EMAIL]</text></g></g>
+<g class="e2"><text x="514" y="82" fill="#E6EDF3" font-size="16" class="m" xml:space="preserve" textLength="38.8">Call</text><text x="562.5" y="82" fill="#FBBF24" font-size="16" class="m" xml:space="preserve" textLength="116.4">555 0100 123</text><rect class="k2" x="559.5" y="65" width="122.4" height="22" rx="4" fill="#34D399"/><g class="o2"><text x="514" y="158" fill="#E6EDF3" font-size="16" class="m" xml:space="preserve" textLength="38.8">Call</text><text x="562.5" y="158" fill="#34D399" font-size="16" class="m" xml:space="preserve" textLength="67.9">[PHONE]</text></g></g>
+</svg>
